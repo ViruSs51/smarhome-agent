@@ -351,6 +351,13 @@ def actions_node(state: SmartHomeState) -> dict:
         "aprinde_condiționerul",
         "stinge_condiționerul",
         "setează_condiționerul",
+        "inchide_computer",
+        "aprinde_computer",
+        "uda_florile",
+        "buhneste_cemera",
+        "trimite_robotii_in_atac",
+        "porneste_muzica",
+        "fa_sa_danseze"
     ]
     if not state.text_transcribed:
         print("[node] no transcript -> actions=[]")
